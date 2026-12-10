@@ -442,6 +442,13 @@
     <priority>0.6</priority>
   </url>
 
+    <url>
+    <loc>https://tukoteam.com/en/blog/shopify-analytics-sessions-vs-google-analytics-discrepancy</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <!-- Producto -->
   <url>
     <loc>https://tukoteam.com/drops</loc>
